@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/arbeidskrav2oop.ee.csproj",
+      "projectUniqueName": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/arbeidskrav2oop.ee.csproj",
       "projectName": "arbeidskrav2oop.ee",
-      "projectPath": "/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/arbeidskrav2oop.ee.csproj",
+      "projectPath": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/arbeidskrav2oop.ee.csproj",
       "packagesPath": "/Users/elisabeteilertsen/.nuget/packages/",
-      "outputPath": "/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/",
+      "outputPath": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/elisabeteilertsen/.nuget/NuGet/NuGet.Config"
