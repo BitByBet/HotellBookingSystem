@@ -1,0 +1,14 @@
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/bin/Debug/net10.0/arbeidskrav2oop.ee
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/bin/Debug/net10.0/arbeidskrav2oop.ee.deps.json
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/bin/Debug/net10.0/arbeidskrav2oop.ee.runtimeconfig.json
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/bin/Debug/net10.0/arbeidskrav2oop.ee.dll
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/bin/Debug/net10.0/arbeidskrav2oop.ee.pdb
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/arbeidskrav2oop.ee.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/arbeidskrav2oop.ee.AssemblyInfoInputs.cache
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/arbeidskrav2oop.ee.AssemblyInfo.cs
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/arbeidskrav2oop.ee.csproj.CoreCompileInputs.cache
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/arbeidskrav2oop.ee.dll
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/refint/arbeidskrav2oop.ee.dll
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/arbeidskrav2oop.ee.pdb
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/arbeidskrav2oop.ee.genruntimeconfig.cache
+/Users/elisabeteilertsen/Desktop/arbeidskrav2oop.ee/obj/Debug/net10.0/ref/arbeidskrav2oop.ee.dll
