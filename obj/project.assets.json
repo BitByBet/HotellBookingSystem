@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/arbeidskrav2oop.ee.csproj",
-      "projectName": "arbeidskrav2oop.ee",
-      "projectPath": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/arbeidskrav2oop.ee.csproj",
+      "projectUniqueName": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/HotelBookingSystem.csproj",
+      "projectName": "HotelBookingSystem",
+      "projectPath": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/HotelBookingSystem.csproj",
       "packagesPath": "/Users/elisabeteilertsen/.nuget/packages/",
       "outputPath": "/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/",
       "projectStyle": "PackageReference",

@@ -1,0 +1,15 @@
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/bin/Debug/net10.0/HotelBookingSystem
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/bin/Debug/net10.0/HotelBookingSystem.deps.json
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/bin/Debug/net10.0/HotelBookingSystem.runtimeconfig.json
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/bin/Debug/net10.0/HotelBookingSystem.dll
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/bin/Debug/net10.0/HotelBookingSystem.pdb
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.AssemblyInfoInputs.cache
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.AssemblyInfo.cs
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.csproj.CoreCompileInputs.cache
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.sourcelink.json
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.dll
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/refint/HotelBookingSystem.dll
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.pdb
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/HotelBookingSystem.genruntimeconfig.cache
+/Users/elisabeteilertsen/Desktop/HotelBookingSystem/obj/Debug/net10.0/ref/HotelBookingSystem.dll

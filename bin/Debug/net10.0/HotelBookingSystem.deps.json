@@ -6,15 +6,15 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "arbeidskrav2oop.ee/1.0.0": {
+      "HotelBookingSystem/1.0.0": {
         "runtime": {
-          "arbeidskrav2oop.ee.dll": {}
+          "HotelBookingSystem.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "arbeidskrav2oop.ee/1.0.0": {
+    "HotelBookingSystem/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

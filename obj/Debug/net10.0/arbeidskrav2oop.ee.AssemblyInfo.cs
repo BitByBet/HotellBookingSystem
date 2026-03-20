@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("arbeidskrav2oop.ee")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8fea29f4e01ecd84b5669eb44b7a691fb2e0e6a5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+579be16a61c6930e2f588b9d90bf8ea135d91284")]
 [assembly: System.Reflection.AssemblyProductAttribute("arbeidskrav2oop.ee")]
 [assembly: System.Reflection.AssemblyTitleAttribute("arbeidskrav2oop.ee")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
